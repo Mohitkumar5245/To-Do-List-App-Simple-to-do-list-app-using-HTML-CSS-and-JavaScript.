@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>Simple To-Do List App</h1>
+        <p class="lead">Add, mark, and delete your daily tasks.</p>
+      </div>
+    </header>
+
+    <form id="addForm">
+      <input id="taskInput" type="text" placeholder="Add Your Work Here.." autocomplete="off">
+      <button type="submit" class="add-btn">Add</button>
+    </form>
+
+    <ul id="taskList" class="tasks"></ul>
+
+    <div class="meta">
+      <div id="counts">0 tasks</div>
+      <button id="clearCompleted" class="clear">Clear completed</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
